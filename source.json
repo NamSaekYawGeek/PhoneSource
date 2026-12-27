@@ -1,0 +1,35 @@
+{
+  "name": "PhoneSource",
+  "apps": [
+    {
+      "name": "Filza",
+      "bundleIdentifier": "com.34306.filza5",
+      "developerName": "34306",
+      "localizedDescription": "Filza",
+      "iconURL": "https://github.com/34306.png",
+      "versions": [
+        {
+          "version": "5.0.1",
+          "date": "2026-12-27T14:01:13Z",
+          "size": 21304979,
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.6/FilzaJailed27.ipa",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "com.apple.developer.team-identifier",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Filza uses Face ID to authenticate",
+          "NSLocalNetworkUsageDescription": "Filza connects to file servers on your local network (SMB, SFTP, FTP, WebDAV) and finds Windows file shares by name.",
+          "NSPhotoLibraryAddUsageDescription": "To save photos and videos to photo library.",
+          "NSPhotoLibraryUsageDescription": "To save photos and videos to photo library."
+        }
+      }
+    }
+  ],
+  "news": []
+}
