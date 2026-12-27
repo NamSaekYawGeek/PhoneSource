@@ -1,0 +1,45 @@
+name: Read Filza application icon
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/filza-icon.yml']
+permissions: {}
+jobs:
+  icon:
+    runs-on: macos-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the published IPA and read its primary icon
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --proto '=https' -fsSL --retry 2 -o package.ipa 'https://github.com/34306/FilzaJailed27/releases/download/3.6/FilzaJailed27.ipa'
+          echo '6f8d8c7cee9fcfc6f9b6f1ee1625dbfdc6135415ea0ccd0e565a117b516a18c7  package.ipa' | shasum -a 256 -c -
+          unzip -Z1 package.ipa | grep -Ei '^Payload/[^/]+\.app/[^/]*icon[^/]*\.png$' || true
+          python3 - <<'PY'
+          import plistlib,zipfile,re
+          with zipfile.ZipFile("package.ipa") as z:
+              info, = [n for n in z.namelist() if re.fullmatch(r'Payload/[^/]+\.app/Info\.plist',n)]
+              p=plistlib.loads(z.read(info))
+              assert p["CFBundleIdentifier"]=="com.34306.filza5"
+              print("Bundle", p["CFBundleIdentifier"],p["CFBundleShortVersionString"])
+              icon=p['CFBundleIcons']['CFBundlePrimaryIcon']
+              print(icon)
+              names=icon.get('CFBundleIconFiles',[]) + ['AppIcon60x60']
+              base=info[:-10]
+              choices=[base+n+s for s in ('@3x.png','@2x.png','.png') for n in reversed(names)]
+              f=next(n for n in choices if n in z.namelist())
+              print("Selected",f)
+              assert z.getinfo(f).file_size < 2000000
+              open('Original.png','wb').write(z.read(f))
+          PY
+          if head -c 16 Original.png | grep -aq CgBI; then
+            xcrun pngcrush -revert-iphone-optimizations -q Original.png Filza.png
+          else
+            cp Original.png Filza.png
+          fi
+          sips -g pixelWidth -g pixelHeight Filza.png
+          shasum -a 256 Filza.png
+          base64 -i Filza.png | tr -d '\n' | fold -w 400 | sed 's/^/FILZAPNG /'
+          echo
