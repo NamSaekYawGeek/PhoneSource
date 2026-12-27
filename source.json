@@ -5,7 +5,7 @@
       "name": "Filza",
       "bundleIdentifier": "com.34306.filza5",
       "developerName": "34306",
-      "localizedDescription": "Filza",
+      "localizedDescription": "FilzaJailed27 是 34306 基于 Filza 5.0.1 制作的侧载版。你可以浏览文件夹、管理应用文件，也可以连接局域网中的 SMB、SFTP、FTP 和 WebDAV 服务器。系统卷保持只读。\n\n作者标注的兼容范围\n• A12 至 A18 Pro：iOS 17.0 至 26.0.1，其中不支持 iOS 18.7.2 至 18.7.7。\n• A13 至 A20 Pro：iOS 27.0 至 27.2.1，包含启用 MTE 的设备。\n\n已知问题\niPhone 11、iPhone 11 Pro 和 iPhone SE（第二代）在 iOS 27.0 和 27.0.1 上的兼容性问题仍未解决。",
       "iconURL": "https://github.com/34306.png",
       "versions": [
         {
@@ -13,7 +13,8 @@
           "date": "2026-12-27T14:01:13Z",
           "size": 21304979,
           "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.6/FilzaJailed27.ipa",
-          "minOSVersion": "15.0"
+          "minOSVersion": "15.0",
+          "localizedDescription": "FilzaJailed27 3.6 · Filza 5.0.1\n\n针对运行 iOS 27.2 至 27.2.1 的 iPhone 11、11 Pro 和 SE（第二代），修复了更改文件所有者时可能出现的“pid N is not on allproc”错误。\n\n作者仅在搭载 M5 的 iPad 上验证了这项修复，尚未在 A13 设备上实测。A13 设备每次打开应用后首次更改权限可能需要几分钟，期间界面可能暂时无响应。\n\n已知问题\n上述三款机型在 iOS 27.0 和 27.0.1 上的兼容性问题仍未解决。"
         }
       ],
       "appPermissions": {
@@ -28,8 +29,11 @@
           "NSPhotoLibraryAddUsageDescription": "To save photos and videos to photo library.",
           "NSPhotoLibraryUsageDescription": "To save photos and videos to photo library."
         }
-      }
+      },
+      "subtitle": "FilzaJailed27 · 未越狱设备上的文件管理器"
     }
   ],
-  "news": []
+  "news": [],
+  "subtitle": "FilzaJailed27 中文订阅源",
+  "description": "PhoneSource 整理 FilzaJailed27 的中文介绍、兼容范围和更新日志。安装包由 34306 的 GitHub Releases 提供。"
 }
