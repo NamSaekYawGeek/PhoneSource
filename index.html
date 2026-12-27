@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PhoneSource</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f4fa;color:#0d2440;font:16px/1.55 system-ui,sans-serif}
+main{max-width:740px;margin:auto;padding:32px 18px}header,article{padding:23px;border-radius:22px;margin:15px 0}
+header{background:#102b49;color:white}article{background:white;border:1px solid #dce5f1}
+h1,h2{margin:8px 0 4px;line-height:1.2}h1{font-size:32px}small{color:#126d68;font-weight:650}
+header small{letter-spacing:2px;color:#82ede0}a,button{display:inline-block;padding:12px 16px;border-radius:12px;
+background:#8ef3dc;color:#062f33;border:0;font:600 15px system-ui;text-decoration:none;margin:6px 4px 0 0}
+button{background:#244867;color:white;cursor:pointer}header div{font:13px/1.5 monospace;color:#bed7ee;margin:16px 0}
+main{overflow-wrap:anywhere}.id,.meta,footer{font-size:13px;color:#49627b}.id{font-family:monospace;margin-top:6px}
+details{font-size:14px;border-top:1px solid #edf2f8;margin-top:16px;padding-top:14px}summary{cursor:pointer}
+</style><main><header><small>PHONESOURCE　/　1 APPS</small>
+<h1>PhoneSource</h1><div id="url">请将此页面与 source.json 一起部署到 HTTPS 网站。</div>
+<section hidden id="actions"><a id="add">添加到 SideStore</a><button id="copy">复制源地址</button></section>
+</header><article><small>34306</small>
+<h2>Filza</h2><div class="id">com.34306.filza5</div>
+<p>Filza</p>
+<div class="meta">v5.0.1　·　20.3 MiB　·　2026-12-27</div>
+<details><summary>查看权限声明（7）</summary>
+<div class="id">application-identifier</div><div class="id">com.apple.developer.team-identifier</div><div class="id">get-task-allow</div><div class="id">NSFaceIDUsageDescription</div><div class="id">NSLocalNetworkUsageDescription</div><div class="id">NSPhotoLibraryAddUsageDescription</div><div class="id">NSPhotoLibraryUsageDescription</div></details></article><footer>订阅保存应用信息。安装时由 SideStore 从上游下载 IPA。</footer></main>
+<script>
+if (location.protocol==='https:'){
+ const u=new URL('source.json',location.href).href;
+ document.getElementById('url').textContent=u;
+ document.getElementById('actions').hidden=false;
+ document.getElementById('add').href='sidestore://source?url='+encodeURIComponent(u);
+ document.getElementById('copy').onclick=async function(){
+ try{await navigator.clipboard.writeText(u);this.textContent='已复制'}
+ catch(e){this.textContent='请长按上方地址复制'}}
+}
+</script></html>
