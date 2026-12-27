@@ -6,7 +6,7 @@
       "bundleIdentifier": "com.34306.filza5",
       "developerName": "34306",
       "localizedDescription": "FilzaJailed27 是 34306 基于 Filza 5.0.1 制作的侧载版。你可以浏览文件夹、管理应用文件，也可以连接局域网中的 SMB、SFTP、FTP 和 WebDAV 服务器。系统卷保持只读。\n\n作者标注的兼容范围\n• A12 至 A18 Pro：iOS 17.0 至 26.0.1，其中不支持 iOS 18.7.2 至 18.7.7。\n• A13 至 A20 Pro：iOS 27.0 至 27.2.1，包含启用 MTE 的设备。\n\n已知问题\niPhone 11、iPhone 11 Pro 和 iPhone SE（第二代）在 iOS 27.0 和 27.0.1 上的兼容性问题仍未解决。",
-      "iconURL": "https://github.com/34306.png",
+      "iconURL": "https://namsaekyawgeek.github.io/PhoneSource/icons/filza-5.0.1.png",
       "versions": [
         {
           "version": "5.0.1",
@@ -35,5 +35,6 @@
   ],
   "news": [],
   "subtitle": "FilzaJailed27 中文订阅源",
-  "description": "PhoneSource 整理 FilzaJailed27 的中文介绍、兼容范围和更新日志。安装包由 34306 的 GitHub Releases 提供。"
+  "description": "PhoneSource 整理 FilzaJailed27 的中文介绍、兼容范围和更新日志。安装包由 34306 的 GitHub Releases 提供。",
+  "iconURL": "https://namsaekyawgeek.github.io/PhoneSource/icons/filza-5.0.1.png"
 }
